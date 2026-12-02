@@ -1,0 +1,268 @@
+/* CSS Reset */
+body, header, nav, main, footer, h1, div, img, ul, figure, figcaption, section, article, aside, audio, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+body {
+	background-color: #000;
+}
+
+p {
+	text-align: left;
+}
+
+main p a {
+	text-decoration: none;
+	font-weight: 600;
+}
+
+main p a:hover {
+	color: #000752;
+	text-decoration: underline;
+}
+
+header {
+	height: 5%;
+	background-color: #ccbca5;
+	text-align: center;
+	padding-top: 10px;
+}
+
+header img {
+	margin: 0 auto;
+	height: 10em;
+}
+
+/* Style rules for navigation area */
+nav {
+	padding: 1%;
+	background-color: #ccbca5;
+	margin-top: -1px;
+	margin-bottom: -1px;
+}
+
+nav ul {
+    list-style-type: none;
+    text-align: center;
+}
+
+nav li {
+    font-size: 1.5em;
+	font-weight: 700;
+    font-family: 'Montserrat', sans-serif;
+	color: #000;
+	margin-left: 15px;
+	border-top: 1px solid #000;
+}
+
+nav li:first-child {
+    border-top: none;
+}
+
+nav li a {
+    display: block;
+    color: #000;
+	padding-bottom: 10px;
+	padding: 10px;
+    text-decoration: none;
+}
+
+nav li:hover {
+	background-color: #a69a88;
+}
+
+h3 {
+	display: block;
+}
+
+h3 a {
+	text-decoration: none;
+	color: #545454;
+}
+
+/* Style rules for main content */
+main {
+	background-color: #eddcc2;
+    padding: 2%;
+    font-size: 1.15em;
+    font-family: 'Noto Sans', serif;
+}
+
+article {
+	border: 1px black solid;
+	border-radius: 5px;
+	background-color: #fff;
+	margin: 5px;
+	background-image: linear-gradient(to bottom right, white, #e6fafc);
+	min-height: 50%;
+}
+
+article:nth-of-type(2) {
+	background-image: linear-gradient(to top left, white, #e6fafc);
+	}
+
+article h2, article p {
+	margin: 10px;
+}
+
+article img {
+	width: 80%;
+	border-radius: 5px;
+}
+
+legend {
+	background-color: #fff;
+	font-weight: bold;
+	font-size: 1.15em;
+	border: 2px solid black;
+	border-radius: 3px;
+}
+
+form {
+	width: 90%;
+    margin: 0 auto;
+}
+
+fieldset {
+	background-color: #f5eedc;
+	border-radius: 5px;
+}
+
+label {
+	display: block;
+}
+
+fieldset, input	{ 
+    margin-bottom: 2%;
+}
+
+ol {
+	list-style-type: none;
+	display: inline;
+}
+
+.btn {
+    grid-column: 1 / span 3;
+    }
+	
+#submit {
+	margin: 0 auto;
+	display: block;
+	border: none;
+	border-radius: 10px;
+	padding: 1%;
+	font-weight: bold;
+	background-color: #bdbdbd;
+}
+
+#submit:hover {
+	background-color: #d9d9d9;
+}
+
+#form {
+    margin-top: 2%;
+    background-color: #f5ecd3;
+    padding: 2%;
+	border-radius: 80px;
+}
+
+/* Style rules for footer content */
+footer {
+	background-color: #000;
+	padding: 1%;
+}
+
+footer p {
+    font-size: 0.75em;
+    text-align: center;
+    color: #fff;
+    padding: 0 1em;
+}
+
+footer p a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.bold {
+	font-weight: 900;
+}
+
+.border {
+	border: 10px white solid;
+	background-color: #fff;
+	border-radius: 10px;
+	line-height: 2.5em;
+}
+
+.center {
+	text-align: center;
+}
+
+/* Media Query for Tablet Viewport */
+@media screen and (min-width: 750px), print {
+	
+	header {
+		text-align: center;
+		height: 5%;
+	}
+	
+		/* Tablet Viewport: Style rules for nav area */
+	nav {
+		padding: 30px;
+	}
+		
+    nav li {
+        border-top: none;
+        display: inline-block;
+    }
+    
+    nav li a {
+        padding: 0.1em 0.75em;
+    }
+	
+}
+
+/* Media Query for Desktop Viewport */
+@media screen and (min-width: 1024px), print {
+	
+	header {
+		float: left;
+		width: 15%;
+		padding-left: 10px;
+		height: 8em;
+	}
+	
+	h3 {
+		display: inline-block;
+	}
+	
+	/* Style rules for navigation area */
+	nav {
+		height: 5%;
+		padding: 5em 2em 3.5em 0;
+		background-color: #ccbca5;
+	}
+
+	nav li {
+		padding-top: 10px;
+		padding-bottom: 10px;
+		margin-left: 5%;
+		border-radius: 10px;
+	}
+	
+	#grid {
+		display: grid;
+		grid-template-columns: 33% 33% 33%;
+		grid-gap: 5px;
+	}
+	
+	.form-grid {
+		display: grid;
+		grid-template-columns: 33% 33% 33%;
+        grid-gap: 20px;
+	}
+
+}
